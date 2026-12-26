@@ -3,6 +3,7 @@
 Founder of **[CitedMetrics](https://citedmetrics.com/)** - Generative Engine Optimization (GEO) & AI Citation Engineering Desk.
 
 [![AI Crawler Ready](https://citedmetrics.com/api/badge.svg?domain=citedmetrics.com)](https://citedmetrics.com/check/?domain=citedmetrics.com)
+[![Bing AI Citations (90d): 477,768 (52 owned sites)](https://citedmetrics.com/api/citations-badge.svg)](https://citedmetrics.com/proof-report/)
 
 Before founding [CitedMetrics](https://citedmetrics.com/), I worked as a Production Leader in jet-engine assembly quality assurance at **Rolls-Royce** and as a Production Manager at **WEC Group**. I bring deterministic, measurable QA engineering to technical AI search readiness: verifying `robots.txt` crawler access under RFC 9309, server-side rendered HTML parity, commercial Schema.org JSON-LD entity graphs, and off-site entity corroboration across ChatGPT, Perplexity, Claude, and Google AI Overviews.
 
@@ -28,6 +29,7 @@ npx github:kingymon1/citedmetrics-check https://citedmetrics.com
 - **2026 US B2B AI Citation Benchmark (`n=159`):** [https://citedmetrics.com/research/](https://citedmetrics.com/research/)
 - **ACRS v1.0 Scoring Methodology:** [https://citedmetrics.com/methodology/](https://citedmetrics.com/methodology/)
 - **Public Weekly Dogfood Telemetry Lab:** [https://citedmetrics.com/dogfood/](https://citedmetrics.com/dogfood/)
+- **Verified First-Party Portfolio Proof Report (`477,768` 90d / `580,982` 6m Bing AI Citations, `52/74` owned sites):** [https://citedmetrics.com/proof-report/](https://citedmetrics.com/proof-report/)
 - **Audited Results & Transparency Standard:** [https://citedmetrics.com/results/](https://citedmetrics.com/results/)
 - **Journalist Source Room & Open Fact Bank:** [https://citedmetrics.com/press/](https://citedmetrics.com/press/)
 - **Machine-Readable Entity Graph:** [https://citedmetrics.com/entity.json](https://citedmetrics.com/entity.json)
